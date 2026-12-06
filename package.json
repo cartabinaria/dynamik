@@ -35,7 +35,7 @@
 		"@vite-pwa/sveltekit": "^1.1.0",
 		"daisyui": "^5.7.50",
 		"dayjs": "^1.11.23",
-		"dompurify": "^3.4.17",
+		"dompurify": "^3.5.0",
 		"eslint": "^10.13.0",
 		"eslint-config-prettier": "^10.1.8",
 		"eslint-plugin-svelte": "^3.23.1",
